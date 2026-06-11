@@ -1,0 +1,6 @@
+{
+  "id": "CodeMao",
+  "displayName": "CodeMao",
+  "description": "A Codex pet based on the provided CodeMao character reference.",
+  "spritesheetPath": "spritesheet-compact.webp"
+}

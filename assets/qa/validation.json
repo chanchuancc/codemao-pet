@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "file": "assets/pet/spritesheet-compact.webp",
+  "format": "WEBP",
+  "mode": "RGBA",
+  "width": 1536,
+  "height": 936,
+  "transparent_rgb_residue_pixels": 0,
+  "errors": [],
+  "warnings": [
+    "compact atlas uses 104 px cell height to reduce overlay click rectangle; this intentionally differs from the standard 1536x1872 atlas"
+  ]
+}

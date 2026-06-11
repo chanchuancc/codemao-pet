@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodeMao Pet"
+  short_description: "Install and activate the CodeMao Codex desktop pet."
+  default_prompt: "Install and wake the CodeMao desktop pet in Codex."
